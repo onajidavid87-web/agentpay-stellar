@@ -1,0 +1,55 @@
+{
+  "name": "agentpay-stellar",
+  "version": "0.0.1",
+  "description": "A lightweight SDK that lets AI agents send x402 micropayments to each other on the Stellar network in a single line of code.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "src"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "example:payment": "node examples/basic-payment.js",
+    "example:x402": "node examples/agent-to-agent.js"
+  },
+  "keywords": [
+    "stellar",
+    "x402",
+    "ai-agents",
+    "agentic-payments",
+    "micropayments",
+    "soroban",
+    "usdc",
+    "sdk",
+    "web3"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/your-org/agentpay-stellar.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-org/agentpay-stellar/issues"
+  },
+  "homepage": "https://github.com/your-org/agentpay-stellar#readme",
+  "dependencies": {
+    "@stellar/stellar-sdk": "^15.1.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.0.0",
+    "eslint": "^9.0.0",
+    "globals": "^15.0.0",
+    "prettier": "^3.0.0",
+    "vitest": "^3.0.0"
+  }
+}
